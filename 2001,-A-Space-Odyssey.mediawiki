@@ -5,16 +5,20 @@ Arthur C. Clarke.<ref name='6'>Radio France — [https://www.radiofrance.fr/fran
 __TOC__
 <br/><br/>
 Dans la vaste galaxie du cinéma, ''2001, l'Odyssée de l'espace'' s'élève tel un monolithe mystérieux, défiant les normes narratives et invitant les spectateurs à une exploration visuelle et philosophique sans précédent. Du titre original ''2001: A Space Odyssey'', ce long-métrage américano-britannique de science-fiction sort en salles en '''1968''', au moment où [https://fr.wikipedia.org/wiki/Stanley_Kubrick Stanley Kubrick] est déjà une tête d'affiche du cinéma américain. En 2h29, il aborde dans son œuvre les thèmes vastes et philosophiques de l'espace, de l'évolution humaine et de la technologie (particulièrement de l'[https://fr.wikipedia.org/wiki/Intelligence_artificielle intelligence artificielle]).
-<br/><br/>
-[[https://github.com/AmirTC/TD1/blob/main/bowman.webp|height=550px]]
+<br/><br/><br/>
+[[https://github.com/AmirTC/TD1/blob/main/5ca17d82f2085607216567.jpg]]
 <br/><br/>
 = Genèse =
 Les années 1960, marquées par la [https://fr.wikipedia.org/wiki/Guerre_froide rivalité Est-Ouest], voient une intense compétition pour la conquête de l’espace, inspirant les créateurs du monde entier. En France, [https://fr.wikipedia.org/wiki/Herg%C3%A9 Hergé] lance [https://fr.wikipedia.org/wiki/Objectif_Lune Tintin Objectif Lune] en '''1950'''. Les Soviétiques prennent l’avantage avec [https://fr.wikipedia.org/wiki/Spoutnik_1 Spoutnik 1]
 en '''1957''', suivis par les Américains avec [https://fr.wikipedia.org/wiki/Explorer_1 Explorer 1]. En '''1961''', Youri Gagarine devient le premier homme a effectué un vol spatial. Finalement, [https://fr.wikipedia.org/wiki/John_Fitzgerald_Kennedy Kennedy] promet d’envoyer un Américain sur la Lune d'ici la fin de la décennie<ref name='1'>Yannick Dehée — [https://shs.cairn.info/revue-hermes-la-revue-2002-2-page-45?lang=fr ''Kubrick, l'espace de l'Odyssée'']</ref>.
 Cet optimisme constant concernant la conquête de l'espace constitue un fait insolite en lien avec le film car il paru en salles un an avant la fameuse mission spatial qui permis à l'Homme de poser pour une première fois un pied sur la Lune. 
 <br/><br/>
+[[https://github.com/AmirTC/TD1/blob/main/gagarin.jpg|height=200px]]
+<br/><br/>
 Avant ''2001'', Kubrick avait comme projet de réaliser un documentaire extraterrestre avec ''[https://fr.wikipedia.org/wiki/Docteur_Folamour Docteur Folamour]''. Cette idée, finalement abandonnée, l'a quand même conduit à explorer le genre de la science-fiction, alors inédit pour lui<ref name='2'>Paul Duncan — ''Stanley Kubrick : un poète visuel 1928-1999''</ref>. En 1964, devenu alors grand amateur de science-fiction, Kubrick souhaite réaliser un film qui corresponde à l’état le plus avancé des connaissances scientifiques de l’époque<ref name='1'/>. C'est pourquoi il entreprit de collaborer avec le meilleur auteur de SF de l'époque, du moins le plus sérieux et crédible pour son œuvre. Après avoir lu ''La Sentinelle'', une nouvelle de l'écrivain [https://fr.wikipedia.org/wiki/Arthur_C._Clarke Arthur C. Clarke], il rencontre l'auteur pour discuter de la thématique de son nouveau projet. Plus tard, le cinéaste propose à [https://fr.wikipedia.org/wiki/Metro-Goldwyn-Mayer MGM] de produire « le meilleur film de science-fiction jamais réalisé »<ref name='1'/>.
-
+<br/><br/>
+[[https://github.com/AmirTC/TD1/blob/main/kubrick&clarke.jpg|alt=test|height=200px]]
+<br/>
 = Production =
 Pour la réalisation du film, Kubrick a rassemblé une équipe technique impressionnante : 25 spécialistes des effets spéciaux, 35 décorateurs et 70 techniciens ont été mobilisés.<ref name='3'>Florian Paume — [https://retourverslecinema.com/galerie/dans-les-coulisses-de-2001-lodyssee-de-lespace ''Dans les coulisses de 2001 : l’Odyssée de l’Espace'']</ref>
 La salle de commande du vaisseau Discovery, en particulier, a nécessité un investissement majeur, avec la construction d'un décor de près de 30 tonnes, coûtant 750 000 $. Le tournage a débuté le '''29 décembre 1965''' et a duré sept mois, suivi de deux années de postproduction. Le budget initial de 6 millions de dollars a finalement dépassé les 10 millions, en partie à cause des nombreux effets spéciaux utilisés<ref name='2'/>. Le film a expérimenté des techniques novatrices et a bénéficié de la collaboration de scientifiques et d'experts en exploration spatiale, les effets spéciaux représentant 60 % du budget total.
