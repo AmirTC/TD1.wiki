@@ -12,6 +12,7 @@ _L'Homme découvre l'outil_
 
 
 
+
 Pour éviter de rentrer dans les détails de la narration, nous dévoilerons seulement que, à travers 2h29, le film explore, à travers diverses périodes de l'histoire humaine, l'influence d'une intelligence mystérieuse sur le développement de l'humanité. Entre la sérénité qu'apporte la symphonie du *Beau Danube bleu* et l'angoisse oppressante qu'ajoute le *Requiem for Soprano*, *2001, l'Odyssée de l'espace* transporte le spectateur dans un univers contrasté et saisissant, mêlant beauté et tension pour accentuer l'étrangeté et le mystère de son récit.
 
 # Analyse
