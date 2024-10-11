@@ -7,7 +7,8 @@ Le récit du film est scindé en quatre actes distincts :
 
 Dans le premier acte, qui se déroule « à l'aube de l'humanité », une tribu de primates hominidés se trouve constamment attaquée par un groupe rival pour un point d'eau. La découverte énigmatique et soudaine d'un monolithe noir pousse le chef de la tribu à accomplir un geste audacieux et révolutionnaire : en utilisant un os comme arme, il attaque et élimine ses ennemis. Le premier outil est créé.
 
-[[https://github.com/AmirTC/TD1/blob/main/apes.jpg|height=200px]] <br/> ''_L'Homme découvre l'outil._''
+[![apes.jpg](https://i.postimg.cc/zBpF6QKs/apes.jpg)](https://postimg.cc/344GDnL1)
+
 
 
 Pour éviter de rentrer dans les détails de la narration, nous dévoilerons seulement que, à travers 2h29, le film explore, à travers diverses périodes de l'histoire humaine, l'influence d'une intelligence mystérieuse sur le développement de l'humanité. Entre la sérénité qu'apporte la symphonie du *Beau Danube bleu* et l'angoisse oppressante qu'ajoute le *Requiem for Soprano*, *2001, l'Odyssée de l'espace* transporte le spectateur dans un univers contrasté et saisissant, mêlant beauté et tension pour accentuer l'étrangeté et le mystère de son récit.
