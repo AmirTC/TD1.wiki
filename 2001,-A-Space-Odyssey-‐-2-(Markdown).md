@@ -2,7 +2,7 @@
 Le récit du film est scindé en quatre actes distincts :
 * 🐒 L'aube de l'humanité
 * 🌑 Des vaisseaux dans l'espace
-* 🪐 '''''<b>La mission Jupiter, 18 mois plus tard
+* 🪐 La mission Jupiter, 18 mois plus tard
 * ♾️ '''''<b>Jupiter et au-delà de l'infini</b>'''''
 
 Dans le premier acte, qui se déroule « à l'aube de l'humanité », une tribu de primates hominidés se trouve constamment attaquée par un groupe rival pour un point d'eau. La découverte énigmatique et soudaine d'un monolithe noir pousse le chef de la tribu à accomplir un geste audacieux et révolutionnaire: en utilisant un os comme arme, il attaque et élimine ses ennemis. Le premier outil est créé.
@@ -22,3 +22,30 @@ Par opposition à la philosophie, Arthur C. Clarke a évoqué dans un entretien 
 
 = Références =
 <references/>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
