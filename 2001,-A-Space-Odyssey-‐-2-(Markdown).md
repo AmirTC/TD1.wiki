@@ -19,7 +19,9 @@ Pour éviter de rentrer dans les détails de la narration, nous dévoilerons seu
 # Analyse
 Que ça soit à cause du monolithe noir ou de l'ordinateur de bord *HAL 9000*, *2001, l'Odyssée de l'espace* plonge le spectateur dans une réflexion philosophique et métaphysique profonde sur l'intelligence artificielle, le mystère de l'univers et la place de l'humanité face à des forces qui la dépassent, autour de concepts nietzschéens ou encore cartésiens, qui poussent le spectateur à une interrogation inouïe. [Matthieu Santelli](https://www.critikat.com/actualite-cine/critique/2001-lodyssee-de-lespace) — Il était une fois... L'Homme
 
-[nietz.jpg](https://postimg.cc/GHrBcL1q) '' _Portrait de Nietzsche_.''
+[![nietz.jpg](https://i.postimg.cc/654CfqbJ/nietz.jpg)](https://postimg.cc/GHrBcL1q)  
+
+_Portrait de Nietzsche_.
 
 Par opposition à la philosophie, Arthur C. Clarke a évoqué dans un entretien : « *Il n'y a pas d'allusion direct à Dieu dans le film, et dans le livre Dieu est seulement une notion implicite. Mais si quelqu'un veut voir dans ce film l'histoire des rapports de l'Homme à Dieu, je trouve qu'il en a tout à fait le droit*. » [INA](https://www.ina.fr/ina-eclaire-actu/video/man4500309356/l-ecrivain-arthur-c-clarke-a-propos-de-2001-l-odyssee-de-l-espace) — L'écrivain Arthur C. Clarke à propos de 2001 : l'Odyssée de l'espace, ajoutant ainsi une grande liberté d'interprétation du film. C'est d'ailleurs une caractéristique de l'œuvre voulue par le réalisateur. En effet, Stanley Kubrick refusa de suivre un synopsis évident, préférant une structure faite de scènes classiques (comme des échanges entre scientifiques ou une conférence de presse pleine de langue de bois) et des séquences proches de l'expérimentation visuelle. Il évita volontairement les conventions habituelles de la science-fiction, supprimant de nombreux dialogues pour laisser place à une réflexion ouverte.
 
