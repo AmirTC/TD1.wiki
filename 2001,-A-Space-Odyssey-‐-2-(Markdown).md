@@ -17,7 +17,7 @@ _L'Homme découvre l'outil_
 Pour éviter de rentrer dans les détails de la narration, nous dévoilerons seulement que, à travers 2h29, le film explore, à travers diverses périodes de l'histoire humaine, l'influence d'une intelligence mystérieuse sur le développement de l'humanité. Entre la sérénité qu'apporte la symphonie du *Beau Danube bleu* et l'angoisse oppressante qu'ajoute le *Requiem for Soprano*, *2001, l'Odyssée de l'espace* transporte le spectateur dans un univers contrasté et saisissant, mêlant beauté et tension pour accentuer l'étrangeté et le mystère de son récit.
 
 # Analyse
-Que ça soit à cause du monolithe noir ou de l'ordinateur de bord *HAL 9000*, *2001, l'Odyssée de l'espace* plonge le spectateur dans une réflexion philosophique et métaphysique profonde sur l'intelligence artificielle, le mystère de l'univers et la place de l'humanité face à des forces qui la dépassent, autour de concepts nietzschéens ou encore cartésiens, qui poussent le spectateur à une interrogation inouïe. [Matthieu Santelli](https://www.critikat.com/actualite-cine/critique/2001-lodyssee-de-lespace) — Il était une fois... L'Homme
+Que ça soit à cause du monolithe noir ou de l'ordinateur de bord *HAL 9000*, *2001, l'Odyssée de l'espace* plonge le spectateur dans une réflexion philosophique et métaphysique profonde sur l'intelligence artificielle, le mystère de l'univers et la place de l'humanité face à des forces qui la dépassent, autour de concepts nietzschéens ou encore cartésiens, qui poussent le spectateur à une interrogation inouïe. Matthieu Santelli[1] — Il était une fois... L'Homme
 
 [![nietz.jpg](https://i.postimg.cc/654CfqbJ/nietz.jpg)](https://postimg.cc/GHrBcL1q)  
 
@@ -28,4 +28,4 @@ Par opposition à la philosophie, Arthur C. Clarke a évoqué dans un entretien 
 À plusieurs égards, *2001* se présente comme le tout premier "grand" film de science-fiction dans l’histoire du cinéma : il se distingue par l'ampleur de son ambition, l'immense effort du réalisateur, des ressources hors normes, et une réception publique et critique mitigée.
 
 # Références
-<references/>
+[1]:https://www.critikat.com/actualite-cine/critique/2001-lodyssee-de-lespace
