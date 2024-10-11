@@ -28,4 +28,4 @@ Par opposition à la philosophie, Arthur C. Clarke a évoqué dans un entretien 
 À plusieurs égards, *2001* se présente comme le tout premier "grand" film de science-fiction dans l’histoire du cinéma : il se distingue par l'ampleur de son ambition, l'immense effort du réalisateur, des ressources hors normes, et une réception publique et critique mitigée.
 
 # Références
-[1]:https://www.critikat.com/actualite-cine/critique/2001-lodyssee-de-lespace
+1:https://www.critikat.com/actualite-cine/critique/2001-lodyssee-de-lespace
