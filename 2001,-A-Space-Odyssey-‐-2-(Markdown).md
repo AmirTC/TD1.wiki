@@ -13,17 +13,15 @@ _L'Homme découvre l'outil_.
 Pour éviter de rentrer dans les détails de la narration, nous dévoilerons seulement que, à travers 2h29, le film explore, à travers diverses périodes de l'histoire humaine, l'influence d'une intelligence mystérieuse sur le développement de l'humanité. Entre la sérénité qu'apporte la symphonie du *Beau Danube bleu* et l'angoisse oppressante qu'ajoute le *Requiem for Soprano*, *2001, l'Odyssée de l'espace* transporte le spectateur dans un univers contrasté et saisissant, mêlant beauté et tension pour accentuer l'étrangeté et le mystère de son récit.
 
 # Analyse
-Que ça soit à cause du monolithe noir ou de l'ordinateur de bord *HAL 9000*, *2001, l'Odyssée de l'espace* plonge le spectateur dans une réflexion philosophique et métaphysique profonde sur l'intelligence artificielle, le mystère de l'univers et la place de l'humanité face à des forces qui la dépassent, autour de concepts nietzschéens ou encore cartésiens, qui poussent le spectateur à une interrogation inouïe. Matthieu Santelli[1] — Il était une fois... L'Homme
+Que ça soit à cause du monolithe noir ou de l'ordinateur de bord *HAL 9000*, *2001, l'Odyssée de l'espace* plonge le spectateur dans une réflexion philosophique et métaphysique profonde sur l'intelligence artificielle, le mystère de l'univers et la place de l'humanité face à des forces qui la dépassent, autour de concepts nietzschéens ou encore cartésiens, qui poussent le spectateur à une interrogation inouïe. [1]
 
 [![nietz.jpg](https://i.postimg.cc/654CfqbJ/nietz.jpg)](https://postimg.cc/GHrBcL1q) <br/>
 _Portrait de Nietzsche_.
 
-Par opposition à la philosophie, Arthur C. Clarke a évoqué dans un entretien : « *Il n'y a pas d'allusion direct à Dieu dans le film, et dans le livre Dieu est seulement une notion implicite. Mais si quelqu'un veut voir dans ce film l'histoire des rapports de l'Homme à Dieu, je trouve qu'il en a tout à fait le droit*. » INA[2] — L'écrivain Arthur C. Clarke à propos de 2001 : l'Odyssée de l'espace, ajoutant ainsi une grande liberté d'interprétation du film. C'est d'ailleurs une caractéristique de l'œuvre voulue par le réalisateur. En effet, Stanley Kubrick refusa de suivre un synopsis évident, préférant une structure faite de scènes classiques (comme des échanges entre scientifiques ou une conférence de presse pleine de langue de bois) et des séquences proches de l'expérimentation visuelle. Il évita volontairement les conventions habituelles de la science-fiction, supprimant de nombreux dialogues pour laisser place à une réflexion ouverte.
+Par opposition à la philosophie, Arthur C. Clarke a évoqué dans un entretien : « *Il n'y a pas d'allusion direct à Dieu dans le film, et dans le livre Dieu est seulement une notion implicite. Mais si quelqu'un veut voir dans ce film l'histoire des rapports de l'Homme à Dieu, je trouve qu'il en a tout à fait le droit*. » [2], ajoutant ainsi une grande liberté d'interprétation du film. C'est d'ailleurs une caractéristique de l'œuvre voulue par le réalisateur. En effet, Stanley Kubrick refusa de suivre un synopsis évident, préférant une structure faite de scènes classiques (comme des échanges entre scientifiques ou une conférence de presse pleine de langue de bois) et des séquences proches de l'expérimentation visuelle. Il évita volontairement les conventions habituelles de la science-fiction, supprimant de nombreux dialogues pour laisser place à une réflexion ouverte.
 
-À plusieurs égards, *2001* se présente comme le tout premier "grand" film de science-fiction dans l’histoire du cinéma : il se distingue par l'ampleur de son ambition, l'immense effort du réalisateur, des ressources hors normes, et une réception publique et critique mitigée.
+À plusieurs égards, *2001* se présente comme le tout premier "grand" film de science-fiction dans l’histoire du cinéma : il se distingue par l'ampleur de son ambition, l'immense effort du réalisateur, des ressources hors normes, et une réception publique et critique mitigée. [3]
 
-# Références
 [1]: https://www.critikat.com/actualite-cine/critique/2001-lodyssee-de-lespace 
 [2]: https://www.ina.fr/ina-eclaire-actu/video/man4500309356/l-ecrivain-arthur-c-clarke-a-propos-de-2001-l-odyssee-de-l-espace
-
-
+[3]: https://shs.cairn.info/revue-hermes-la-revue-2002-2-page-45?lang=fr
