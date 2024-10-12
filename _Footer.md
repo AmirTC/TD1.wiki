@@ -1,4 +1,4 @@
 **Crédits** :
 
-_TAHA CHAOUI Amir_ - G4B <br/>
-_AGGAB Mohamed_ - G4B
+_TAHA CHAOUI Amir_ - Groupe 4B <br/>
+_AGGAB Mohamed_ - Groupe 4B
